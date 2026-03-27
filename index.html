@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Aspiring Frontend Developer</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTopBtn" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <div class="nav-container">
+            <h1 class="logo">Port<span>folio</span></h1>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <!-- Hamburger menu for mobile -->
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="home fade-in">
+            <div class="home-content">
+                <h3>Hello, I am</h3>
+                <h1>Pillem Keerthi</h1>
+                <h2>Aspiring Frontend Developer</h2>
+                <p>I build interactive, responsive, and beautifully designed websites. Welcome to my personal portfolio!
+                </p>
+                <div class="home-btns">
+                    <a href="#projects" class="btn btn-primary">View Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+                <div class="home-socials">
+                    <a href="https://www.linkedin.com/in/keerthi-pillem-2aa77b330" target="_blank"
+                        aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/Keerthi-1706" target="_blank" aria-label="GitHub"><i
+                            class="fab fa-github"></i></a>
+                    <a href="https://www.instagram.com/_keerthi_1709" target="_blank" aria-label="Instagram"><i
+                            class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <!-- Decorative Graphic/Image Container -->
+            <div class="home-img hidden">
+                <img src="kicky.jpeg" alt="Pillem Keerthi" class="profile-img">
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <h2 class="section-title hidden">About <span>Me</span></h2>
+            <div class="about-content hidden">
+                <div class="about-text">
+                    <p>
+                        Hello! I am a 2nd year B.Tech student in Artificial Intelligence and Data Science (AI & DS).
+                        I have completed a 3-month Python programming course from Amazon Zuvy and a 10-month DSA
+                        course using Java. Currently, I am learning frontend development and building responsive
+                        websites to improve my skills. I am a quick learner and passionate about technology,
+                        and I am actively exploring open-source programs like GirlScript Summer of Code.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills">
+            <h2 class="section-title hidden">My <span>Skills</span></h2>
+            <div class="skills-container hidden">
+                <!-- HTML -->
+                <div class="skill-card">
+                    <i class="fab fa-html5 skill-icon" style="color: #e34f26;"></i>
+                    <h3>HTML</h3>
+                </div>
+                <!-- CSS -->
+                <div class="skill-card">
+                    <i class="fab fa-css3-alt skill-icon" style="color: #1572b6;"></i>
+                    <h3>CSS</h3>
+                </div>
+                <!-- JavaScript -->
+                <div class="skill-card">
+                    <i class="fab fa-js-square skill-icon" style="color: #f7df1e;"></i>
+                    <h3>JavaScript</h3>
+                </div>
+                <!-- Python -->
+                <div class="skill-card">
+                    <i class="fab fa-python skill-icon" style="color: #3776ab;"></i>
+                    <h3>Python</h3>
+                </div>
+                <!-- Java -->
+                <div class="skill-card">
+                    <i class="fab fa-java skill-icon" style="color: #007396;"></i>
+                    <h3>Java</h3>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects">
+            <h2 class="section-title hidden">My <span>Projects</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1: Cloud-Backend-Build -->
+                <div class="project-card hidden">
+                    <div class="project-img">
+                        <i class="fas fa-cloud"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>Cloud-Backend-Build</h3>
+                        <p>A backend project demonstrating basic cloud-based architecture and development concepts.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Keerthi-1706/cloud-backend-build.git" target="_blank" class="btn btn-primary btn-sm">
+                                <i class="fab fa-github"></i> View Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact">
+            <h2 class="section-title hidden">Contact <span>Me</span></h2>
+            <div class="contact-container hidden">
+                <div class="contact-info">
+                    <p class="contact-message">Feel free to reach out to me for opportunities or collaboration.</p>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:pillemkeerthi13@gmail.com">pillemkeerthi13@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Your Name. Built with ❤️ and Code.</p>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
